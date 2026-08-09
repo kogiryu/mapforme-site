@@ -10,11 +10,14 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://kogiryu.github.io/mapforme-site/assets/img/poster.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/img/favicon.png">
+<link rel="icon" href="assets/img/favicon.png?v=2">
+<!-- iOS の「ホーム画面に追加」はこれが無いとページの画像を切り出してしまう。180px・透過なしが要件 -->
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="MapForMe">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=3">
+<link rel="stylesheet" href="assets/css/site.css?v=4">
 </head>
 <body>
 
@@ -37,7 +40,7 @@
     <h1 class="sr-only">MapForMe — 保存したスポット、迷子にしない。Google マップの「行きたい」を、取り込み・整理・検索・プランまで、ひとつに。</h1>
     <img class="poster" src="assets/img/poster.jpg" alt="MapForMe のキービジュアル。「保存したスポット、迷子にしない。」Google マップの『行きたい』を、取り込み・自動整理・検索・プランまでひとつに。" width="1122" height="1402" fetchpriority="high">
     <div class="hero-actions">
-      <span class="btn btn-soon">App Store で近日公開<small>（現在審査中）</small></span>
+      <a class="btn btn-store" href="https://apps.apple.com/jp/app/id6789819858">App Store で入手<small>iPhone・無料でダウンロード</small></a>
       <a class="btn btn-ghost" href="guide/">取り込みガイドを見る</a>
     </div>
     <p class="hero-note">アカウント登録不要 ・ 広告なし ・ データは端末の中に</p>
@@ -189,8 +192,18 @@
       <div class="plan pro">
         <span class="badge">おすすめ</span>
         <h3>MapForMe Pro</h3>
-        <p class="price">¥400<small> / 月</small></p>
-        <p class="price-alt">年額 ¥4,000（2か月分お得）</p>
+        <div class="plan-options">
+          <div class="opt opt-primary">
+            <p class="opt-head"><span class="opt-name">年額</span><span class="opt-save">27% お得</span></p>
+            <p class="price">¥4,400<small> / 年</small></p>
+            <p class="opt-sub">1か月あたり ¥367</p>
+          </div>
+          <div class="opt">
+            <p class="opt-head"><span class="opt-name">月額</span></p>
+            <p class="price price-sm">¥500<small> / 月</small></p>
+            <p class="opt-sub">まずは1か月から</p>
+          </div>
+        </div>
         <ul>
           <li>無料版のすべての機能</li>
           <li>取り込み時の自動整理を、より多くの場所に</li>
@@ -302,7 +315,7 @@
     <h2>「行きたい」だらけ、卒業。</h2>
     <p class="section-lead" style="margin-inline:auto">保存して終わりだった場所を、行ける場所に。</p>
     <div class="hero-actions">
-      <span class="btn btn-soon">App Store で近日公開<small>（現在審査中）</small></span>
+      <a class="btn btn-store" href="https://apps.apple.com/jp/app/id6789819858">App Store で入手<small>iPhone・無料でダウンロード</small></a>
     </div>
   </div>
 </section>
