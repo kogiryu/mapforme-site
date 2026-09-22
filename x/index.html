@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>App Store へ移動中 | MapForMe</title>
+  <!-- X（@melkito_works）に貼る専用リンク。App Store のキャンペーン計測（ct=x）へ転送する。
+       生の App Store URL を貼ると、どの投稿から来た人か分からなくなる（2026-08-10 の教訓）。
+       ASC が発行する形は国コードが無いと 404 になるので /jp/ を補っている。 -->
+  <noscript><meta http-equiv="refresh" content="0;url=https://apps.apple.com/jp/app/apple-store/id6789819858?pt=129117799&ct=x&mt=8"></noscript>
+</head>
+<body>
+  <p style="font-family:sans-serif;text-align:center;margin-top:40vh;color:#888">
+    App Store へ移動しています…<br>
+    <a href="https://apps.apple.com/jp/app/apple-store/id6789819858?pt=129117799&ct=x&mt=8">移動しない場合はこちら</a>
+  </p>
+  <script>
+    // 即時の転送でもよいが、Hadalog（legal-web/x.html）と同じ形に揃えておく。
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        location.replace('https://apps.apple.com/jp/app/apple-store/id6789819858?pt=129117799&ct=x&mt=8');
+      }, 200);
+    });
+  </script>
+</body>
+</html>
